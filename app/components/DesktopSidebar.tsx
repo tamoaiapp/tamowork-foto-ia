@@ -88,7 +88,7 @@ function IconAccount() {
   );
 }
 
-const HIDDEN_PATHS = ["/login", "/onboarding", "/privacidade", "/convite", "/planos"];
+const HIDDEN_PATHS = ["/login", "/onboarding", "/privacidade", "/convite", "/planos", "/cancelar"];
 
 function isDesktop(): boolean {
   if (typeof window === "undefined") return false;
